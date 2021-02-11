@@ -198,7 +198,7 @@ img {
 .logo-1 {
 	padding: 0px 0 0 0px;
 	width: 450px;
-	margin-left: -125px;
+	margin-left: -170px
 }
 .conjunto{
 	margin-bottom: 50px;
@@ -433,7 +433,7 @@ img {
 	display: table-cell;
 	vertical-align: middle;
 	text-align: center;
-	padding: 20px 30px;
+	padding: 0px 0px;
 	background: #522f83;
 	border-radius: 5px;
 	font-size: 32px;
