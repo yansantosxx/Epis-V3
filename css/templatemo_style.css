@@ -263,7 +263,13 @@ img {
 
 #top-menu {
 	background: white;
-	display: none;
+}
+
+@media (max-width: 900px) {
+	#top-menu {
+		background: white;
+		display: none;
+	}
 }
 
 #top-menu ul {
