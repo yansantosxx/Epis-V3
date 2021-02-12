@@ -119,7 +119,7 @@
             </div>
           </div>
 
-<!--          <div class="col-lg-5" id="formulario">
+          <div class="col-lg-5" id="formulario">
             <form class="book-form" method="post" action="./query.php">
               <div class="row align-items-center">
                 <div class="mb-3 mb-md-4 col-md-12">
@@ -172,7 +172,12 @@
                     placeholder="Digite o número da inscrição" style="text-align: left;">
                 </div>
                 <div class="mb-3 mb-md-4 col-md-12">
-                  <input type="number" required name="cpf_cnpj" class="form-control" placeholder="Digite o número do CPF ou CNPJ" style="text-align: left;">
+                  <input type="text" required name="cpf_cnpj" class="form-control" 
+                    placeholder="Digite o número do CPF ou CNPJ" style="text-align: left;">
+                </div>
+                <div class="col-md-12">
+                  <input type="submit" value="ACESSAR" class="btn btn-primary"
+                    style="margin-left: 105px; margin-top: 20px; width: 55%;">
                 </div>
               </div>
             </form>
@@ -180,22 +185,8 @@
         </div>
       </div>
     </div>
+
   </div>
--->
-<div class="col-lg-5">
-<div class="col-md-12">
-  <a href="https://cfo.octamed.com.br/"><input type="submit" value="ACESSAR" class="btn btn-primary"
-    style="margin-left: 150px;
-    margin-top: 125px;
-    width: 70%;
-    height: 65px;
-    font-size: 20px;"></a>
-</div>
-</div>
-</div>
-</div>
-  </div>
-</div>
   <!-- <div class="clear"></div>
   <div class="templatemo_reasonbg">
     <h2>Why choose us?</h2>
@@ -374,7 +365,7 @@
 							<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive"><i class="fa fa-plus-circle"></i></button>
 						</h2>
 					</div>
-					<div id="collapseThree" class="collapse" aria-labelledby="headingFive" data-parent="#accordionExample">
+					<div id="collapseFive" class="collapse" aria-labelledby="headingFive" data-parent="#accordionExample">
 						<div class="card-body">Em caso de compras acima de R$250,00, a Campanha EPIs assegura entrega sem taxa, na opção de frete convencional. Para os demais fretes, Sedex e Sedex 10, a taxa será cobrada normalmente.</div>
 					</div>
         </div>
@@ -385,7 +376,7 @@
 							<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix"><i class="fa fa-plus-circle"></i></button>
 						</h2>
 					</div>
-					<div id="collapseThree" class="collapse" aria-labelledby="headingSix" data-parent="#accordionExample">
+					<div id="collapseSix" class="collapse" aria-labelledby="headingSix" data-parent="#accordionExample">
 						<div class="card-body">Não. Convênios ocorrem sem qualquer ônus financeiro ao Conselho Federal de Odontologia ou repasse de valores entre as partes envolvidas.</div>
 					</div>
         </div>
@@ -490,7 +481,7 @@
               <div class="col-md-9">
                 <div class="txtarea">
                   <textarea name="message" rows="10" class="form-control" id="message"
-                    style="font-weight: 300;">Mensagem</textarea>
+                    style="font-weight: 300;"></textarea>
                 </div>
               </div>
             </div>

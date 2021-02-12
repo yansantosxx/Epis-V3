@@ -49,12 +49,13 @@ public function getConnection()
 $db = DB::getInstance();
 $con = $db->getConnection();
 
+$cpf_cnpj = $_POST['cpf_cnpj'];
 $scro = $_POST['scro'];
 $id_categoria = $_POST['id_categoria'];
 $insc = $_POST['insc'];
 
-$QueryPessoa = ("SELECT `id_situacao` FROM `tb_pessoa` WHERE `scro` LIKE '$scro' and `id_categoria` LIKE '$id_categoria' and `insc` LIKE '$insc' and `insc` != 0");
-$QuerySiscafi = ("SELECT `id_situacao` FROM `tb_siscafi` WHERE `scro` LIKE '$scro' and `id_categoria` LIKE '$id_categoria' and `insc` LIKE '$insc' and `insc` != 0");
+$QueryPessoa = ("SELECT `id_situacao` FROM `tb_pessoa` WHERE `cpf_cnpj` LIKE '$cpf_cnpj' and `scro` LIKE '$scro' and `id_categoria` LIKE '$id_categoria' and `insc` LIKE '$insc' and `insc` != 0");
+$QuerySiscafi = ("SELECT `id_situacao` FROM `tb_siscafi` WHERE `cpf_cnpj` LIKE '$cpf_cnpj' and `scro` LIKE '$scro' and `id_categoria` LIKE '$id_categoria' and `insc` LIKE '$insc' and `insc` != 0");
 
     $stmt = $con->prepare($QueryPessoa);
     $stmt->execute();
