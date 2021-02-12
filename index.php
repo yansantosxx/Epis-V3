@@ -30,6 +30,8 @@ header("Access-Control-Allow-Headers: Content-Type, *");
   <link rel="stylesheet" href="./css/templatemo_misc.css">
 
   <link rel="stylesheet" href="./css/nivo-slider.css">
+
+  
   <link rel="stylesheet" href="./css/slimbox2.css" type="text/css" media="screen" />
   <link href='https://fonts.googleapis.com/css?family=Raleway:400,100,600' rel='stylesheet' type='text/css'>
   <script type="text/javascript" src="js/jquery.min.js"></script>
@@ -267,7 +269,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
         <div class="item project-post">
           <div class="templatemo_about_box">
             <div class="square_coner">
-              <span class="texts-a"><img src="./images/epi_icones-09.svg"></img></span>
+              <span class="texts-a"><img src="./images/epi_icones-10.svg"></img></span>
             </div>
             PREENCHER OS DADOS.
           </div>
@@ -285,7 +287,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
         <div class="item project-post">
           <div class="templatemo_about_box">
             <div class="square_coner">
-              <span class="texts-a"><img src="./images/epi_icones-10.svg"></img></span>
+              <span class="texts-a"><img src="./images/epi_icones-09.svg"></img></span>
             </div>
             ACESSO AOS EPIs
           </div>
