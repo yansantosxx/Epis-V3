@@ -78,13 +78,13 @@ else {
         }
 
         else {
-         echo"<script language='javascript' type='text/javascript'>alert('Os dados inseridos estão incorretos, por favor verifique e valide novamente.');window.location.href='https://epi.cfo.org.br/';</script>";
+         echo"<script language='javascript' type='text/javascript'>alert('Os dados inseridos estão incorretos, por favor verifique e valide novamente.');window.location.href='https://apiv1shj8745.cfo.org.br/';</script>";
          exit();
 
         }
        
 }
-
+?>
 
 
 
