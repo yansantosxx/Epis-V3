@@ -175,7 +175,6 @@ header("Access-Control-Allow-Headers: Content-Type, *");
                     <option value="1">Cirurgião Dentista</option>
                     <option value="3">Técnico e Prótese Dentária</option>
                     <option value="7">Técnico em saúde Bucal</option>
-                    <option value="10">Empresa de Produtos Odontológicos</option>
                     <option value="2">Entidade Prestadora de Assistência Odontológica</option>
                     <option value="4">Laboratório de Protese Dentária</option>
                   </select>
