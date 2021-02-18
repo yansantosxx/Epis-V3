@@ -123,7 +123,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
                 <h2 class="mb-4 section-heading" style="color: #522f83;"><strong>BEM-VINDO</strong></h2>
                 <p class="mb-5" style="color: #522f83;">Seja bem-vindo (a) ao portal <b>“Campanha EPIs”</b> do
                   Conselho Federal de Odontologia (CFO). </p>
-                <p class="mb-5" style="color: #522f83;">Neste espaço, os inscritos em situação ativa no Sistema
+                <p class="mb-5" style="color: #522f83;">Neste espaço, os inscritos em situação ativa e regular no Sistema
                   Conselhos têm acesso a <b>benefícios exclusivos</b> na aquisição
                   de luvas, máscaras cirúrgicas, jalecos descartáveis,
                   protetores faciais, entre outros Equipamentos de Proteção
@@ -193,7 +193,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
                 <span>Exemplo: 000.000.000-00</span>
               </div>
                 <div class="col-md-12">
-                  <input type="submit" value="ACESSAR" class="btn btn-primary">
+                  <input type="submit" value="ACESSAR AGORA" class="btn btn-primary">
                 </div>
               </div>
             </form>
@@ -229,7 +229,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
       </div>
       <div class="mb-4 mb-lg-0 col-sm-6 col-md-6 col-lg-4">
         <div class="wrap-icon">
-          <img src="images/epi_icones roxo-13.svg" alt="Image" class="img-fluid-3-02">
+          <img src="images/EPI_ iconecampanha-13.svg" alt="Image" class="img-fluid-3-02">
         </div>
       </div>
       <div class="mb-4 mb-lg-0 col-sm-6 col-md-6 col-lg-4">
@@ -256,7 +256,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
             <div class="square_coner">
               <span class="texts-a"><img src="./images/epi_icones-08.svg"></img></span>
             </div>
-            ESTAR INSCRITO NO CONSELHO.
+            ESTAR INSCRITO NO CONSELHO
           </div>
           <div class="col-xs-12 col-sm-6 col-md-3 hover-box">
             <div class="inner-hover-box">
@@ -271,7 +271,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
             <div class="square_coner">
               <span class="texts-a"><img src="./images/epi_icones-10.svg"></img></span>
             </div>
-            PREENCHER OS DADOS.
+            PREENCHER OS DADOS
           </div>
           <div class="col-xs-6 col-sm-6 col-md-3 hover-box">
             <div class="inner-hover-box">
@@ -289,7 +289,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
             <div class="square_coner">
               <span class="texts-a"><img src="./images/epi_icones-09.svg"></img></span>
             </div>
-            ACESSO AOS EPIs
+            ACESSAR OS EPIs
           </div>
           <div class="col-xs-6 col-sm-6 col-md-3 hover-box">
             <div class="inner-hover-box">
@@ -305,13 +305,13 @@ header("Access-Control-Allow-Headers: Content-Type, *");
             <div class="square_coner">
               <span class="texts-a"><img src="./images/epi_icones-11.svg"></img></span>
             </div>
-            TAXA ENTREGA
+            TAXA DE ENTREGA
           </div>
           <div class="col-xs-6 col-sm-6 col-md-3 hover-box">
             <div class="inner-hover-box">
               <p>O valor da taxa de entrega, <b>somente</b> será "zerado" ao incluir o cupom de desconto fornecido.
               </p>
-              <p style="font-size: 80%; margin-top: -20px;">* A depender da compra essa taxa de será zerada (frete convencional)</p>
+              <p style="font-size: 80%; margin-top: -20px;">* A depender da compra essa taxa será zerada (frete convencional)</p>
             </div>
           </div>
         </div>
@@ -375,6 +375,17 @@ header("Access-Control-Allow-Headers: Content-Type, *");
 					</div>
         </div>
         <div class="card">
+					<div class="card-header" id="headingSeven">
+						<h2 class="mb-0">
+							<span>Como usar o cupom de desconto?</span>
+							<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven"><i class="fa fa-plus-circle"></i></button>
+						</h2>
+					</div>
+					<div id="collapseSeven" class="collapse" aria-labelledby="headingSeven" data-parent="#accordionExample">
+						<div class="card-body">O cupom é disponibilizado no início do acesso e precisa ser aplicado no ato da aquisição dos EPIs para validar o desconto exclusivo aos inscritos no Sistema Conselhos. Por isso, é importante salvar (anotar) a sequência de números e letras fornecida para facilitar a aplicação dos benefícios.</div>
+					</div>
+        </div>
+        <div class="card">
 					<div class="card-header" id="headingFive">
 						<h2 class="mb-0">
 							<span>A aquisição incide taxa de entrega?</span>
@@ -382,7 +393,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
 						</h2>
 					</div>
 					<div id="collapseFive" class="collapse" aria-labelledby="headingFive" data-parent="#accordionExample">
-						<div class="card-body">Em caso de compras acima de R$250,00, a Campanha EPIs assegura entrega sem taxa, na opção de frete convencional. Para os demais fretes, Sedex e Sedex 10, a taxa será cobrada normalmente.</div>
+						<div class="card-body">As condições especiais da Campanha também abrangem a taxa de entrega. A depender do volume da compra de EPIs, na opção de frete convencional, essa taxa é zerada. Para os demais fretes, Sedex e Sedex 10, a taxa será cobrada normalmente.</div>
 					</div>
         </div>
         <div class="card">
@@ -403,8 +414,8 @@ header("Access-Control-Allow-Headers: Content-Type, *");
   <div class="templatemo_lightgrey" id="Contato">
     <div class="clear"></div>
     <div class="templatemo_paracenter">
-      <h2 style="color: #522f83;">Qualquer dúvida, sugestões ou reclamações, entre em contato.
-        Estamos aqui para te ouvir.</h2>
+      <h2 style="color: #522f83;">Qualquer dúvida, sugestão ou reclamação, entre em contato.
+        Estamos aqui para te ajudar.</h2>
     </div>
     <div class="container">
       <div class="clear"></div>
@@ -458,7 +469,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
               <h2 class="footer-heading mb-4">LOTE 2, QUADRA CA-07, LAGO NORTE, BRASÍLIA – DF, CEP: 71.503-507</h2>
             </div>
             <div class="col-sm-3 col-md-3" style="width: 20%; margin-left: 530px; margin-top: -105px;">
-              <h2 class="footer-heading mb-4">(61) 3033-4499 / 3033-4469 | cfo@cfo.org.br</h2>
+              <h2 class="footer-heading mb-4">(61) 3033-4499 / 3033-4469 | campanhaepis@cfo.org.br</h2>
             </div>
           </div>
         </div>
