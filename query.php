@@ -53,17 +53,23 @@ $cpf_cnpj = $_POST['cpf_cnpj'];
 $scro = $_POST['scro'];
 $id_categoria = $_POST['id_categoria'];
 $insc = $_POST['insc'];
+$cupom = $_GET['cupom'];
 
 $QueryPessoa = ("SELECT `id_situacao` FROM `tb_pessoa` WHERE `cpf_cnpj` LIKE '$cpf_cnpj' and `scro` LIKE '$scro' and `id_categoria` LIKE '$id_categoria' and `insc` LIKE '$insc' and `insc` != 0");
 $QuerySiscafi = ("SELECT `id_situacao` FROM `tb_siscafi` WHERE `cpf_cnpj` LIKE '$cpf_cnpj' and `scro` LIKE '$scro' and `id_categoria` LIKE '$id_categoria' and `insc` LIKE '$insc' and `insc` != 0");
+$QueryCupom = ("SELECT `cupom` FROM `tb_cupom` WHERE `cupom` LIKE '$cupom'");
 
     $stmt = $con->prepare($QueryPessoa);
     $stmt->execute();
     $retorno = $stmt->fetchAll(PDO::FETCH_ASSOC);
     $contagem = count($retorno); 
     if ($contagem > 0 && $contagem != null) {
+        $stmt = $con->prepare($QueryCupom);
+        $stmt->execute();
+        $retornoCupom = $stmt->fetchAll(PDO::FETCH_ASSOC);
+        $contagem = count($retornoCupom); 
         echo '<pre>'.print_r($contagem, true).'</pre>';
-        header('Location: https://cfo.octamed.com.br/');
+        header('Location: https://cfo.octamed.com.br/?cupom=$cupom');
       }
 
 else {
@@ -74,7 +80,11 @@ else {
     echo '<pre>'.print_r($contagem, true).'</pre>';
 
     if ($contagem > 0 && $contagem != null) {
-        header('Location: https://cfo.octamed.com.br/');
+        $stmt = $con->prepare($QueryCupom);
+        $stmt->execute();
+        $retornoCupom = $stmt->fetchAll(PDO::FETCH_ASSOC);
+        $contagem = count($retornoCupom); 
+        header('Location: https://cfo.octamed.com.br/?cupom=$cupom');
         }
 
         else {
