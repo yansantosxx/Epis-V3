@@ -63,6 +63,7 @@ echo $QueryDB;
 
     $stmt = $con->prepare($QueryPessoa);
     $stmt->execute();
+    
     $retorno = $stmt->fetchAll(PDO::FETCH_ASSOC);
     $contagem = count($retorno); 
     
@@ -70,12 +71,14 @@ echo $QueryDB;
         $stmt = $con->prepare($QueryCupom);
         $stmt->execute();
         $retornoCupom = $stmt->fetchAll(PDO::FETCH_ASSOC);
-        var_dump($retornoCupom);
+        
         if(!empty($retornoCupom)){
         $cupom  = $retornoCupom[0]['cupom'];
+        
         $stmtDB = $con->prepare($QueryDB . $cupom . "';");
         echo $QueryDB . $cupom . ";";
         $stmtDB->execute();
+        
         header('Location: https://octamed.com.br/' . "?cupom=$cupom");
         }
     }
@@ -83,18 +86,22 @@ echo $QueryDB;
 else {
     $stmt = $con->prepare($QuerySiscafi);
     $stmt->execute();
+    
     $retorno = $stmt->fetchAll(PDO::FETCH_ASSOC);
     $contagem = count($retorno); 
+    
     echo '<pre>'.print_r($contagem, true).'</pre>';
 
     if ($contagem > 0 && $contagem != null) {
         $stmt = $con->prepare($QueryCupom);
         $stmt->execute();
         $retornoCupom = $stmt->fetchAll(PDO::FETCH_ASSOC);
+    
         if(!empty($retornoCupom)){
             $cupom  = $retornoCupom[0]['cupom'];
             $stmtDB = $con->prepare($QueryDB . $cupom . "';");
             $stmtDB->execute();
+    
             header('Location: https://octamed.com.br/' . "?cupom=$cupom");
             }
         }
