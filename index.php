@@ -188,8 +188,8 @@ header("Access-Control-Allow-Headers: Content-Type, *");
                     placeholder="Digite o número do CPF ou CNPJ" style="text-align: left;">
                 </div>
                 <div class="mb-3 mb-md-4 col-md-12">
-                <span>Por favor, insira o número do CPF/CNPJ com as devidas pontuações.</span>
-                <span>Exemplo: 000.000.000-00</span>
+                <span style="color: red"><b>Por favor, insira o número do CPF/CNPJ com as devidas pontuações.</b></span>
+                <p style="color: red"><b>Exemplo: 000.000.000-00</b></p>
               </div>
                 <div class="col-md-12">
                   <input type="submit" value="ACESSAR AGORA" class="btn btn-primary">
@@ -200,20 +200,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
         </div>
       </div>
     </div>
-
   </div>
-  <!-- <div class="clear"></div>
-  <div class="templatemo_reasonbg">
-    <h2>Why choose us?</h2>
-         <p>Mauris placerat lacinia justo vitae feugiat. Vestibulum convallis leo vel tortor ultricies aliquam.</p>
-          <div class="clear height10"></div>
-        <div class="fa fa-bell-o"></div>
-          <div class="fa fa-tablet"></div>
-          <div class="fa fa-lock"></div>
-    <div class="clear height20"></div>
-          <a class="btn btn-large btn-primary" href="#">Read More</a>
-  </div>
--->
 
   <div class="clear"></div>
   <div class="templatemo_reasonbg">
