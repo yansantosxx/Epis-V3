@@ -372,6 +372,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
         </div>
 			</div>
 </div>
+</div>
 
   <!--Contact Start -->
   <div class="templatemo_lightgrey" id="Contato">
@@ -431,7 +432,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
             <div class="col-sm-3 col-md-3" style="margin-left: -20px;">
               <h2 class="footer-heading mb-4">LOTE 2, QUADRA CA-07, LAGO NORTE, BRASÍLIA – DF, CEP: 71.503-507</h2>
             </div>
-            <div class="col-sm-3 col-md-3" style="width: 20%; margin-left: 530px; margin-top: -105px;">
+            <div class="col-sm-3 col-md-3" style="width: 30%; margin-left: 530px; margin-top: -92px;">
               <h2 class="footer-heading mb-4">(61) 3033-4499 / 3033-4469 | campanhaepis@cfo.org.br</h2>
             </div>
           </div>
