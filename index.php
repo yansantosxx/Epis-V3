@@ -2,7 +2,6 @@
 <html>
 
 <head>
-
 <?php
 $cookie_name = "cookie_cfo_octamed";
 $cookie_value = "asd9a876das7f89as6872ghihad87GHASG787sad8";
@@ -13,27 +12,21 @@ header("Access-Control-Allow-Credentials: true");
 header("Access-Control-Allow-Methods: GET, POST");
 header("Access-Control-Allow-Headers: Content-Type, *");
 ?>
-
   <title>EPI - Conselho Federal de Odontologia</title>
   <meta name="keywords" content="" />
   <meta name="description" content="" />
-  <!-- 
-    Smoothy Template 
-    https://templatemo.com/tm-396-smoothy
-    -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
   <!-- Bootstrap -->
   <link href="./css/bootstrap.min.css" rel="stylesheet">
   <link href="./css/font-awesome.min.css" rel="stylesheet">
   <link href="./css/templatemo_style.css" rel="stylesheet">
   <link rel="stylesheet" href="./css/templatemo_misc.css">
-
   <link rel="stylesheet" href="./css/nivo-slider.css">
-
-  
   <link rel="stylesheet" href="./css/slimbox2.css" type="text/css" media="screen" />
   <link href='https://fonts.googleapis.com/css?family=Raleway:400,100,600' rel='stylesheet' type='text/css'>
+  
   <script type="text/javascript" src="js/jquery.min.js"></script>
   <script type="text/JavaScript" src="js/slimbox2.js"></script>
 
@@ -43,6 +36,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
       <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
       <script src="https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js"></script>
     <![endif]-->
+
   <link rel="stylesheet" type="text/css" href="./css/ddsmoothmenu.css" />
   <script type="text/javascript" src="./js/jquery.min.js"></script>
   <script type="text/javascript" src="./js/ddsmoothmenu.js"></script>
@@ -99,24 +93,13 @@ header("Access-Control-Allow-Headers: Content-Type, *");
       <a href="#"><img src="images/banner_img-03.jpg" alt="slide 1" /></a>
       <!--	<a href="#"><img src="images/banner_img-04.jpg" alt="slide 2" /></a> -->
       <a href="#"><img src="images/banner_img-06.jpg" alt="slide 3" /></a>
-
     </div>
-    <!--            <div class="templatemo_caption">
-                    <div class="templatemo_slidetitle">Retina Ready & Responsive</div>
-                    <div class="clear"></div>
-                    <h1>Free HTML CSS Template</h1>
-                    <div class="clear"></div>
-             		<p>Smoothy Template is from templatemo website. Download it free to edit and use this layout for your personal or commercial websites. Credit goes to <a rel="nofollow" href="https://unsplash.com" target="_parent">Unsplash</a> for photos used in this template.</p>
-	          	    <a class="btn btn-large btn-primary" href="#">Read More</a>
-              </div>  
-              -->
   </header>
 
   <div class="section6 templatemo_partner" id="templatemo_partners">
     <div class="container">
       <div class="row">
         <div class="col-md-12">
-
           <div class="col-lg-7">
             <div class="row mb-5 mb-lg-0">
               <div class="convenio">
@@ -204,7 +187,6 @@ header("Access-Control-Allow-Headers: Content-Type, *");
 
   <div class="clear"></div>
   <div class="templatemo_reasonbg">
-
     <div class="row text-center justify-content-center mb-4">
     </div>
     <div class="row">
@@ -233,9 +215,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
       <h2 style="text-align: center; font-size: 230%; color: #522f83; opacity: 1;"><b>Como Funciona?</b></h2>
       <hr style="width: 15%;">
       </hr>
-      <p style="text-align: center;
-    margin-bottom: 50px;
-    font-size: 155%; color: #522f83; font-weight: 500;">Para ter acesso aos benefícios exclusivos, o inscrito deverá seguir os passos abaixo:</p>
+      <p style="text-align: center; margin-bottom: 50px; font-size: 155%; color: #522f83; font-weight: 500;">Para ter acesso aos benefícios exclusivos, o inscrito deverá seguir os passos abaixo:</p>
       <div class="col-xs-6 col-sm-6 col-md-3 templatemo_col12">
         <div class="item project-post">
           <div class="templatemo_about_box">
@@ -261,10 +241,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
           </div>
           <div class="col-xs-6 col-sm-6 col-md-3 hover-box">
             <div class="inner-hover-box">
-              <p>Informar estado, categoria,
-                número de inscrição, CPF
-                e/ou CNPJ – e clicar em
-                “acesse agora”</p>
+              <p>Informar estado, categoria, número de inscrição, CPF e/ou CNPJ – e clicar em “acesse agora”</p>
             </div>
           </div>
         </div>

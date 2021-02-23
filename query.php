@@ -79,7 +79,7 @@ echo $QueryDB;
         echo $QueryDB . $cupom . ";";
         $stmtDB->execute();
         
-        header('Location: https://octamed.com.br/' . "?cupom=$cupom");
+        header('Location: https://www.cfo.octamed.com.br/' . "?cupom=$cupom");
         }
     }
    
@@ -102,7 +102,7 @@ else {
             $stmtDB = $con->prepare($QueryDB . $cupom . "';");
             $stmtDB->execute();
     
-            header('Location: https://octamed.com.br/' . "?cupom=$cupom");
+            header('Location: https://www.cfo.octamed.com.br/' . "?cupom=$cupom");
             }
         }
 
