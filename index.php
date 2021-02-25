@@ -158,7 +158,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
                     <option value="">Selecione a Categoria</option>
                     <option value="9">Auxiliar de Prótese Dentária</option>
                     <option value="8">Auxiliar em saúde bucal</option>
-                    <option value="1">Cirurgião Dentista</option>
+                    <option value="1">Cirurgião-Dentista</option>
                     <option value="3">Técnico e Prótese Dentária</option>
                     <option value="7">Técnico em saúde Bucal</option>
                     <option value="2">Entidade Prestadora de Assistência Odontológica</option>
@@ -314,7 +314,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
 						</h2>
 					</div>
 					<div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionExample">
-						<div class="card-body">A Campanha EPIs é destinada aos inscritos no Sistema Conselhos e em situação ativa e regular – Cirurgiões-Dentistas, Auxiliares e Técnicos em Saúde Bucal e em Prótese Dentária, Empresas de Produtos Odontológicos, Entidades Prestadoras de Assistência Odontológica e Laboratórios de Prótese Dentária.</div>
+						<div class="card-body">A Campanha EPIs é destinada aos inscritos no Sistema Conselhos e em situação ativa e regular – Cirurgiões-Dentistas, Auxiliares e Técnicos em Saúde Bucal e em Prótese Dentária, Entidades Prestadoras de Assistência Odontológica e Laboratórios de Prótese Dentária.</div>
 					</div>
 				</div>
 				<div class="card">
@@ -325,7 +325,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
 						</h2>
 					</div>
 					<div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#accordionExample">
-						<div class="card-body">O principal objetivo é facilitar à categoria aquisições com condições exclusivas de luvas, máscaras cirúrgicas, jalecos descartáveis, protetores faciais, entre outros Equipamentos de Proteção Individual (EPIs).</div>
+						<div class="card-body">O principal objetivo é facilitar à categoria aquisições com condições exclusivas de luvas, máscaras cirúrgicas, jalecos descartáveis, protetores faciais, entre outros Equipamentos de Proteção Individual (EPIs). Pelo resultado do chamamento público, a empresa conveniada deverá aplicar o desconto sobre o valor normal de todos os produtos de EPIs oferecidos". </div>
 					</div>
 				</div>
 				<div class="card">
@@ -336,7 +336,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
 						</h2>
 					</div>
 					<div id="collapseFour" class="collapse" aria-labelledby="headingFour" data-parent="#accordionExample">
-						<div class="card-body">Basta o inscrito no Sistema Conselhos preencher os dados solicitados – estado, categoria, número de inscrição, CPF e/ou CNPJ – e clicar em acesse agora e pronto acesso imediato ao catálogo de EPIs.</div>
+						<div class="card-body">Basta o inscrito no Sistema Conselhos de Odontologia preencher os dados solicitados – estado, categoria, número de inscrição, CPF e/ou CNPJ – clicar em acessar agora e selecionar os itens desejados. Pronto, depois disso o desconto será aplicado automaticamente na finalização da compra.</div>
 					</div>
         </div>
 
@@ -371,7 +371,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
 						</h2>
 					</div>
 					<div id="collapseSix" class="collapse" aria-labelledby="headingSix" data-parent="#accordionExample">
-						<div class="card-body">Não. Convênios ocorrem sem qualquer ônus financeiro ao Conselho Federal de Odontologia ou repasse de valores entre as partes envolvidas.</div>
+						<div class="card-body">Não. Convênios ocorrem sem qualquer ônus financeiro ao Conselho Federal de Odontologia ou repasse de valores entre as partes envolvidas, e obedecem ao firmado no chamamento público</div>
 					</div>
         </div>
 			</div>
@@ -392,7 +392,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
           <div class="container">
             <div class="row">
               <div class="col-md-3">
-                <form role="form" action=./form.php method="POST" id="usrform">
+                <form role="form" action=./senEmail.php method="POST" id="usrform">
                   <div class="form-group">
                     <input name="nome" type="text" class="form-control" id="nome" placeholder="Nome Completo"
                       maxlength="30">
