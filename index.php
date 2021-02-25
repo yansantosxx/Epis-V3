@@ -50,7 +50,6 @@ header("Access-Control-Allow-Headers: Content-Type, *");
 * This notice MUST stay intact for legal use
 * Visit Dynamic Drive at http://www.dynamicdrive.com/ for full source code
 ***********************************************/
-
 -->
 <script type="text/javascript">
   ddsmoothmenu.init({
@@ -378,52 +377,6 @@ header("Access-Control-Allow-Headers: Content-Type, *");
 </div>
 </div>
 
-<?php
-if (isset($_POST['BTEnvia'])) {
- 
- //Variaveis de POST, Alterar somente se necessário 
- //====================================================
- $nome = $_POST['nome'];
- $email = $_POST['email'];
- $telefone = $_POST['assunto']; 
- $mensagem = $_POST['mensagem'];
- //====================================================
- 
- //REMETENTE --> ESTE EMAIL TEM QUE SER VALIDO DO DOMINIO
- //==================================================== 
- $email_remetente = "yan.zaremare@cfo.org.br"; // deve ser uma conta de email do seu dominio 
- //====================================================
- 
- //Configurações do email, ajustar conforme necessidade
- //==================================================== 
- $email_destinatario = "yansantos060796@gmail.com"; // pode ser qualquer email que receberá as mensagens
- $email_reply = "$email"; 
- //====================================================
- 
- //Monta o Corpo da Mensagem
- //====================================================
- $email_conteudo = "Nome = $nome \n"; 
- $email_conteudo .= "Email = $email \n";
- $email_conteudo .= "Assunto = $assunto \n"; 
- $email_conteudo .= "Mensagem = $mensagem \n"; 
- //====================================================
- 
- //Seta os Headers (Alterar somente caso necessario) 
- //==================================================== 
- $email_headers = implode ( "\n",array ( "From: $email_remetente", "Reply-To: $email_reply", "Return-Path: $email_remetente","MIME-Version: 1.0","X-Priority: 3","Content-Type: text/html; charset=UTF-8" ) );
- //====================================================
- 
- //Enviando o email 
- //==================================================== 
- if (mail ($email_destinatario, $email_assunto, nl2br($email_conteudo), $email_headers)){ 
- echo "</b>E-Mail enviado com sucesso!</b>"; 
- } 
- else{ 
- echo "</b>Falha no envio do E-Mail!</b>"; } 
- //====================================================
-} 
-?>
-
   <!--Contact Start -->
   <div class="templatemo_lightgrey" id="Contato">
     <div class="clear"></div>
@@ -438,26 +391,28 @@ if (isset($_POST['BTEnvia'])) {
           <div class="container">
             <div class="row">
               <div class="col-md-3">
-                <form role="form" action="<? $PHP_SELF; ?>" method="POST">
+                <form role="form" action=./form.php method="POST" id="usrform">
                   <div class="form-group">
-                    <input name="nome" type="text" class="form-control" id="fullname" placeholder="Nome Completo"
+                    <input name="nome" type="text" class="form-control" id="nome" placeholder="Nome Completo"
                       maxlength="30">
                   </div>
                   <div class="form-group">
                     <input name="email" type="text" class="form-control" id="email" placeholder="E-mail" maxlength="30">
                   </div>
                   <div class="form-group">
-                    <input name="assunto" type="text" class="form-control" id="subject" placeholder="Assunto"
+                    <input name="assunto" type="text" class="form-control" id="assunto" placeholder="Assunto"
                       maxlength="40">
                   </div>
                   <div><button type="submit" class="btn btn-primary-1" name="BTEnvia">ENVIAR</button></div>
                 </form>
               </div>
               <div class="col-md-9">
+              <div class="form-group">
                 <div class="txtarea">
-                  <textarea name="Mensagem" rows="10" class="form-control" id="message"
+                  <textarea form="usrform" name="mensagem" rows="10" class="form-control" id="mensagem"
                     style="font-weight: 300;"></textarea>
                 </div>
+              </div>
               </div>
             </div>
           </div>
