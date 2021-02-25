@@ -156,9 +156,9 @@ header("Access-Control-Allow-Headers: Content-Type, *");
                 <div class="mb-3 mb-md-4 col-md-12">
                   <select class="form-control" name="id_categoria" required>
                     <option value="">Selecione a Categoria</option>
+                    <option value="1">Cirurgião-Dentista</option>
                     <option value="9">Auxiliar de Prótese Dentária</option>
                     <option value="8">Auxiliar em saúde bucal</option>
-                    <option value="1">Cirurgião-Dentista</option>
                     <option value="3">Técnico e Prótese Dentária</option>
                     <option value="7">Técnico em saúde Bucal</option>
                     <option value="2">Entidade Prestadora de Assistência Odontológica</option>
