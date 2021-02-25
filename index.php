@@ -174,8 +174,9 @@ header("Access-Control-Allow-Headers: Content-Type, *");
                     placeholder="Digite o número do CPF ou CNPJ" style="text-align: left;">
                 </div>
                 <div class="mb-3 mb-md-4 col-md-12">
-                <span style="color: red"><b>Por favor, insira o número do CPF/CNPJ com as devidas pontuações.</b></span>
-                <p style="color: red"><b>Exemplo: 000.000.000-00</b></p>
+                <P style="color: red"><b>Por favor, insira o número do CPF/CNPJ com as devidas pontuações.</b></P>
+                <span style="color: red"><b>Exemplo para CPF: 000.000.000-00</b></span>
+                <p style="color: red"><b>Exemplo para CNPJ: 00.000.000/0000-00</b></p>
               </div>
                 <div class="col-md-12">
                   <input type="submit" value="ACESSAR AGORA" class="btn btn-primary">
@@ -229,7 +230,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
           </div>
           <div class="col-xs-12 col-sm-6 col-md-3 hover-box">
             <div class="inner-hover-box">
-              <p>Estar inscrito no Sistema Conselhos em Situação ativa e regular</p>
+              <p>Estar inscrito no Sistema Conselhos em situação ativa e regular</p>
             </div>
           </div>
         </div>
@@ -259,8 +260,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
           </div>
           <div class="col-xs-6 col-sm-6 col-md-3 hover-box">
             <div class="inner-hover-box">
-              <p>Será disponibilizado o catálogo de EPIs e o cupom de desconto, que precisa ser validado em etapa final
-                após escolha dos itens selecionados.</p>
+              <p>Será disponibilizado o catálogo de EPIs, já com os descontos exclusivos para os inscritos no sistema CFO/CROs.</p>
             </div>
           </div>
         </div>
@@ -275,9 +275,8 @@ header("Access-Control-Allow-Headers: Content-Type, *");
           </div>
           <div class="col-xs-6 col-sm-6 col-md-3 hover-box">
             <div class="inner-hover-box">
-              <p>O valor da taxa de entrega, <b>somente</b> será "zerado" ao incluir o cupom de desconto fornecido.
+              <p>A depender da compra, o valor da taxa de entrega, <b>será "zerado"</b> na opção frete convencional.
               </p>
-              <p style="font-size: 80%; margin-top: -20px;">* A depender da compra essa taxa será zerada (frete convencional)</p>
             </div>
           </div>
         </div>
@@ -337,10 +336,11 @@ header("Access-Control-Allow-Headers: Content-Type, *");
 						</h2>
 					</div>
 					<div id="collapseFour" class="collapse" aria-labelledby="headingFour" data-parent="#accordionExample">
-						<div class="card-body">Basta o inscrito no Sistema Conselhos preencher os dados solicitados – estado, categoria, número de inscrição, CPF e/ou CNPJ – e clicar em acesse agora e pronto acesso imediato ao catálogo de EPIs. Selecionar os itens desejados, aplicar o cupom de desconto e validar a aquisição.</div>
+						<div class="card-body">Basta o inscrito no Sistema Conselhos preencher os dados solicitados – estado, categoria, número de inscrição, CPF e/ou CNPJ – e clicar em acesse agora e pronto acesso imediato ao catálogo de EPIs.</div>
 					</div>
         </div>
-        <div class="card">
+
+      <!--  <div class="card">
 					<div class="card-header" id="headingSeven">
 						<h2 class="mb-0">
 							<span>Como usar o cupom de desconto?</span>
@@ -351,6 +351,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
 						<div class="card-body">O cupom é disponibilizado no início do acesso e precisa ser aplicado no ato da aquisição dos EPIs para validar o desconto exclusivo aos inscritos no Sistema Conselhos. Por isso, é importante salvar (anotar) a sequência de números e letras fornecida para facilitar a aplicação dos benefícios.</div>
 					</div>
         </div>
+-->
         <div class="card">
 					<div class="card-header" id="headingFive">
 						<h2 class="mb-0">
