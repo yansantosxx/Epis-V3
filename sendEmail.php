@@ -2,9 +2,7 @@
 use PHPMailer\PHPMailer\PHPMailer;
 
 
-function sendEmail($dest_email, $name, $scro, $cate, $insc, $cpf_cnpj, $datereq, $database, $keysearch){
-$sql = "";
-try {
+function sendEmail($dest_email, $nome, $email, $assunto, $mensagem, $datereq, $database, $keysearch){
 echo "Enviando resposta para " . $dest_email . "\n";
 $mailer = new PHPMailer(true);
 $mailer->SMTPDebug = 2;
@@ -20,23 +18,15 @@ $mailer->CharSet = "UTF-8";
 $mailer->SMTPSecure = 'tls';
 $mailer->Host = 'email-ssl.com.br';
 $mailer->SMTPAuth = true;
-$mailer->Username = 'anuidade2020@cfo.org.br';
-$mailer->Password = '#Cfoanuidade2020';
+$mailer->Username = 'campanhaepis@cfo.org.br';
+$mailer->Password = 'Xqr6w7J7NMRWdBC9';
 $mailer->FromName = "Conselho federal de Odontologia - CFO";
-$mailer->From = 'anuidade2020@cfo.org.br';
-$mailer->AddAddress($dest_email, $name);
-$mailer->Subject = 'Resposta sobre a solicitação para parcelamento da anuidade 2020 - CFO';
-$mailer->isHTML(true);
+$mailer->From = 'campanhaepis@cfo.org.br';
+$mailer->AddAddress($dest_email, $nome);
+$mailer->Subject = 'Campanha EPIs - CFO';
+$mailer->isHTML(true); 
 
-$msg = 'Esta é uma mensagem automática gerada pelo Sistema da Anuidade 2020. Seu parcelamento esta disponível clicando no <b>link</b> logo a baixo. Na mesma opção pode-se acompanhar a baixa do pagamento sobre o referido debito.';
-$mailer->Body = createMsgEmail($msg, $name, $scro, $cate, $insc, $cpf_cnpj, $datereq);
+$msg = 'Esta é uma mensagem automática gerada pelo Sistema dos EPIS 2021.';
+$mailer->Body = createMsgEmail($msg, $nome, $email, $assunto, $mensagem, $datereq);
 $mailer->Send();
-### atualiza status de envio da solicitação processada ###
-$sql = "UPDATE `queue_response_mailer` SET `status`='(PROCESSED)',`response`='(ENVIADO)',`dateresponse`= '".date("Y-m-d H:i:s")."' WHERE `keysearch`='".$keysearch."';";
-echo ".....Enviado!";
-} catch(Exception $e){
-$sql = "UPDATE `queue_response_mailer` SET `status`='(PROCESSED)',`response`='(NÃO ENVIADO)',`dateresponse`= '".date("Y-m-d H:i:s")."' WHERE `keysearch`='".$keysearch."';";
-echo "Fail - " . $mailer->ErrorInfo;
-}
-$database->query($sql)->fetchAll();
 }

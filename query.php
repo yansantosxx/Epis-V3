@@ -63,7 +63,7 @@ $QuerySiscafi = ("SELECT `id_situacao` FROM `tb_siscafi` WHERE `cpf_cnpj` LIKE '
     $contagem = count($retorno); 
     if ($contagem > 0 && $contagem != null) {
         echo '<pre>'.print_r($contagem, true).'</pre>';
-        header('Location: https://www.octamed.com.br/');
+        header('Location: https://www.octamed.com.br/?cupom=IA2FXAJ51PVR');
       }
 
 else {
@@ -74,7 +74,7 @@ else {
     echo '<pre>'.print_r($contagem, true).'</pre>';
 
     if ($contagem > 0 && $contagem != null) {
-        header('Location: https://www.octamed.com.br/');
+        header('Location: https://www.octamed.com.br/?cupom=IA2FXAJ51PVR');
         }
 
         else {

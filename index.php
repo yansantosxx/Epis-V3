@@ -201,7 +201,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
       </div>
       <div class="mb-4 mb-lg-0 col-sm-6 col-md-6 col-lg-4">
         <div class="wrap-icon">
-          <img src="images/EPI_ iconecampanha-13.svg" alt="Image" class="img-fluid-3-02">
+          <img src="images/ICONE_CONVENIO-13.svg" alt="Image" class="img-fluid-3-02">
         </div>
       </div>
       <div class="mb-4 mb-lg-0 col-sm-6 col-md-6 col-lg-4">
@@ -392,7 +392,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
           <div class="container">
             <div class="row">
               <div class="col-md-3">
-                <form role="form" action=./senEmail.php method="POST" id="usrform">
+                <form role="form" action=./sendEmail.php method="POST" id="usrform">
                   <div class="form-group">
                     <input name="nome" type="text" class="form-control" id="nome" placeholder="Nome Completo"
                       maxlength="30">
