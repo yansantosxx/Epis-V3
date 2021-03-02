@@ -2,6 +2,17 @@
 <html>
 
 <head>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZYHH094T1S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-ZYHH094T1S');
+</script>
+
 <?php
 $cookie_name = "cookie_cfo_octamed";
 $cookie_value = "asd9a876das7f89as6872ghihad87GHASG787sad8";
