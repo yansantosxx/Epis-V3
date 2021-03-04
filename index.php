@@ -3,36 +3,39 @@
 
 <head>
 
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZYHH094T1S"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZYHH094T1S"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
 
-  gtag('config', 'G-ZYHH094T1S');
-</script>
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
 
-<?php
-$cookie_name = "cookie_cfo_octamed";
-$cookie_value = "asd9a876das7f89as6872ghihad87GHASG787sad8";
-setcookie($cookie_name, $cookie_value, time() + 3600, "/"); 
+    gtag('config', 'G-ZYHH094T1S');
+  </script>
 
-header("Access-Control-Allow-Origin: http://191.252.191.11:666");
-header("Access-Control-Allow-Credentials: true");
-header("Access-Control-Allow-Methods: GET, POST");
-header("Access-Control-Allow-Headers: Content-Type, *");
+  <?php
+  $cookie_name = "cookie_cfo_octamed";
+  $cookie_value = "asd9a876das7f89as6872ghihad87GHASG787sad8";
+  setcookie($cookie_name, $cookie_value, time() + 3600, "/");
 
-//$crpt = "Hello";
-//echo md5($str);
+  header("Access-Control-Allow-Origin: http://191.252.191.11:666");
+  header("Access-Control-Allow-Credentials: true");
+  header("Access-Control-Allow-Methods: GET, POST");
+  header("Access-Control-Allow-Headers: Content-Type, *");
 
-?>
+  //$crpt = "Hello";
+  //echo md5($str);
+
+  ?>
   <title>EPI - Conselho Federal de Odontologia</title>
   <meta name="keywords" content="" />
   <meta name="description" content="" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+
   <!-- Bootstrap -->
   <link href="./css/bootstrap.min.css" rel="stylesheet">
   <link href="./css/font-awesome.min.css" rel="stylesheet">
@@ -41,7 +44,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
   <link rel="stylesheet" href="./css/nivo-slider.css">
   <link rel="stylesheet" href="./css/slimbox2.css" type="text/css" media="screen" />
   <link href='https://fonts.googleapis.com/css?family=Raleway:400,100,600' rel='stylesheet' type='text/css'>
-  
+
   <script type="text/javascript" src="js/jquery.min.js"></script>
   <script type="text/JavaScript" src="js/slimbox2.js"></script>
 
@@ -62,15 +65,15 @@ header("Access-Control-Allow-Headers: Content-Type, *");
 * Visit Dynamic Drive at http://www.dynamicdrive.com/ for full source code
 ***********************************************/
 -->
-<script type="text/javascript">
-  ddsmoothmenu.init({
-    mainmenuid: "templatemo_flicker", //menu DIV id
-    orientation: 'h', //Horizontal or vertical menu: Set to "h" or "v"
-    classname: 'ddsmoothmenu', //class added to menu's outer DIV
-    //customtheme: ["#1c5a80", "#18374a"],
-    contentsource: "markup" //"markup" or ["container_id", "path_to_menu_file"]
-  })
-</script>
+  <script type="text/javascript">
+    ddsmoothmenu.init({
+      mainmenuid: "templatemo_flicker", //menu DIV id
+      orientation: 'h', //Horizontal or vertical menu: Set to "h" or "v"
+      classname: 'ddsmoothmenu', //class added to menu's outer DIV
+      //customtheme: ["#1c5a80", "#18374a"],
+      contentsource: "markup" //"markup" or ["container_id", "path_to_menu_file"]
+    })
+  </script>
 </head>
 
 <body>
@@ -177,18 +180,64 @@ header("Access-Control-Allow-Headers: Content-Type, *");
                   </select>
                 </div>
                 <div class="mb-3 mb-md-4 col-md-12">
-                  <input type="number" required name="insc" class="form-control" maxlength="6"
-                    placeholder="Digite o número da inscrição" style="text-align: left;">
+                  <input type="number" required name="insc" class="form-control" maxlength="6" placeholder="Digite o número da inscrição" style="text-align: left;">
                 </div>
-                <div class="mb-3 mb-md-4 col-md-12">
-                  <input type="text" required name="cpf_cnpj" class="form-control" 
-                    placeholder="Digite o número do CPF ou CNPJ" style="text-align: left;">
-                </div>
-                <div class="mb-3 mb-md-4 col-md-12">
-                <P style="color: red"><b>Por favor, insira o número do CPF/CNPJ com as devidas pontuações.</b></P>
-                <span style="color: red"><b>Exemplo para CPF: 000.000.000-00</b></span>
-                <p style="color: red"><b>Exemplo para CNPJ: 00.000.000/0000-00</b></p>
-              </div>
+
+                <tr valign="baseline">
+                  <td>
+                    <div class="mb-3 mb-md-4 col-md-12">
+                      <input type="checkbox" name="emp_liq" id="cpf2" onchange="habilitarCPF()" /><span style="color: #000;"> Clique aqui para digitar seu CPF</span>
+                      <input type="text" required name="cpf_cnpj" id="cpf" class="form-control" maxlength="14" onkeydown="javascript: fMasc( this, mCPF );" disabled placeholder="Digite o número do CPF" style="text-align: left;">
+                    </div>
+                  </td>
+                  <td>
+                    <div class="mb-3 mb-md-4 col-md-12">
+                      <input type="checkbox" name="emp_liq" id="cnpj2" onchange="habilitarCNPJ()" /><span style="color: #000;"> Clique aqui para digitar seu CNPJ</span>
+                      <input type="text" required name="cpf_cnpj" id="cnpj" class="form-control" maxlength="18" disabled placeholder="Digite o número do CNPJ" style="text-align: left;">
+                    </div>
+                  </td>
+                </tr>
+                <script>
+                  function habilitarCPF() {
+                    if (document.getElementById('cpf2').checked) {
+                      document.getElementById('cpf').removeAttribute("disabled");
+                    } else {
+                      document.getElementById('cpf').setAttribute("disabled", "disabled");
+                    }
+                  }
+
+                  function habilitarCNPJ() {
+                    if (document.getElementById('cnpj2').checked) {
+                      document.getElementById('cnpj').removeAttribute("disabled");
+                    } else {
+                      document.getElementById('cnpj').setAttribute("disabled", "disabled");
+                    }
+                  }
+
+                  document.getElementById('cnpj').addEventListener('input', function(e) {
+                    var x = e.target.value.replace(/\D/g, '').match(/(\d{0,2})(\d{0,3})(\d{0,3})(\d{0,4})(\d{0,2})/);
+                    e.target.value = !x[2] ? x[1] : x[1] + '.' + x[2] + '.' + x[3] + '/' + x[4] + (x[5] ? '-' + x[5] : '');
+                  });
+
+                  function fMasc(objeto, mascara) {
+                    obj = objeto
+                    masc = mascara
+                    setTimeout("fMascEx()", 1)
+                  }
+
+                  function fMascEx() {
+                    obj.value = masc(obj.value)
+                  }
+
+                  function mCPF(cpf) {
+                    cpf = cpf.replace(/\D/g, "")
+                    cpf = cpf.replace(/(\d{3})(\d)/, "$1.$2")
+                    cpf = cpf.replace(/(\d{3})(\d)/, "$1.$2")
+                    cpf = cpf.replace(/(\d{3})(\d{1,2})$/, "$1-$2")
+                    return cpf
+                  }
+                </script>
+
                 <div class="col-md-12">
                   <input type="submit" value="ACESSAR AGORA" class="btn btn-primary">
                 </div>
@@ -298,60 +347,60 @@ header("Access-Control-Allow-Headers: Content-Type, *");
   <!--Our Blog Start-->
   <div class="templatemo_blog" id="Perguntas_Frequentes">
     <div class="conjunto">
-    <h2><b>Perguntas Frequentes</b></h2>
-    <hr style="width: 15%;">
-  </hr>
-</div>
+      <h2><b>Perguntas Frequentes</b></h2>
+      <hr style="width: 15%;">
+      </hr>
+    </div>
 
 
-<div class="container" style="margin-bottom: 80px;">
-			<div class="accordion mt-5" id="accordionExample">
-				<div class="card">
-					<div class="card-header" id="headingOne">
-						<h2 class="clearfix mb-0">
-							<span>O que é?</span>
-							<button class="btn btn-link" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne"><i class="fa fa-plus-circle"></i></button>
-						</h2>
-					</div>
-					<div id="collapseOne" class="collapse" aria-labelledby="headingOne" data-parent="#accordionExample">
-						<div class="card-body">A Campanha EPIs é uma iniciativa do CFO pensada para facilitar o acesso de Equipamentos de Proteção Individual (EPIs) à categoria com condições exclusivas. A ação é fruto de chamamento público às empresas do segmento no Brasil.</div>
-					</div>
-				</div>
-				<div class="card">
-					<div class="card-header" id="headingTwo">
-						<h2 class="mb-0">
-							<span>Quem tem direito?</span>
-							<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo"><i class="fa fa-plus-circle"></i></button>
-						</h2>
-					</div>
-					<div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionExample">
-						<div class="card-body">A Campanha EPIs é destinada aos inscritos no Sistema Conselhos e em situação ativa e regular – Cirurgiões-Dentistas, Auxiliares e Técnicos em Saúde Bucal e em Prótese Dentária, Entidades Prestadoras de Assistência Odontológica e Laboratórios de Prótese Dentária.</div>
-					</div>
-				</div>
-				<div class="card">
-					<div class="card-header" id="headingThree">
-						<h2 class="mb-0">
-							<span>Quais os benefícios disponíveis?</span>
-							<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree"><i class="fa fa-plus-circle"></i></button>
-						</h2>
-					</div>
-					<div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#accordionExample">
-						<div class="card-body">O principal objetivo é facilitar à categoria aquisições com condições exclusivas de luvas, máscaras cirúrgicas, jalecos descartáveis, protetores faciais, entre outros Equipamentos de Proteção Individual (EPIs). Pelo resultado do chamamento público, a empresa conveniada deverá aplicar o desconto sobre o valor normal de todos os produtos de EPIs oferecidos". </div>
-					</div>
-				</div>
-				<div class="card">
-					<div class="card-header" id="headingFour">
-						<h2 class="mb-0">
-							<span>Como acessar?</span>
-							<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour"><i class="fa fa-plus-circle"></i></button>
-						</h2>
-					</div>
-					<div id="collapseFour" class="collapse" aria-labelledby="headingFour" data-parent="#accordionExample">
-						<div class="card-body">Basta o inscrito no Sistema Conselhos de Odontologia preencher os dados solicitados – estado, categoria, número de inscrição, CPF e/ou CNPJ – clicar em acessar agora e selecionar os itens desejados. Pronto, depois disso o desconto será aplicado automaticamente na finalização da compra.</div>
-					</div>
+    <div class="container" style="margin-bottom: 80px;">
+      <div class="accordion mt-5" id="accordionExample">
+        <div class="card">
+          <div class="card-header" id="headingOne">
+            <h2 class="clearfix mb-0">
+              <span>O que é?</span>
+              <button class="btn btn-link" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne"><i class="fa fa-plus-circle"></i></button>
+            </h2>
+          </div>
+          <div id="collapseOne" class="collapse" aria-labelledby="headingOne" data-parent="#accordionExample">
+            <div class="card-body">A Campanha EPIs é uma iniciativa do CFO pensada para facilitar o acesso de Equipamentos de Proteção Individual (EPIs) à categoria com condições exclusivas. A ação é fruto de chamamento público às empresas do segmento no Brasil.</div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header" id="headingTwo">
+            <h2 class="mb-0">
+              <span>Quem tem direito?</span>
+              <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo"><i class="fa fa-plus-circle"></i></button>
+            </h2>
+          </div>
+          <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionExample">
+            <div class="card-body">A Campanha EPIs é destinada aos inscritos no Sistema Conselhos e em situação ativa e regular – Cirurgiões-Dentistas, Auxiliares e Técnicos em Saúde Bucal e em Prótese Dentária, Entidades Prestadoras de Assistência Odontológica e Laboratórios de Prótese Dentária.</div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header" id="headingThree">
+            <h2 class="mb-0">
+              <span>Quais os benefícios disponíveis?</span>
+              <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree"><i class="fa fa-plus-circle"></i></button>
+            </h2>
+          </div>
+          <div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#accordionExample">
+            <div class="card-body">O principal objetivo é facilitar à categoria aquisições com condições exclusivas de luvas, máscaras cirúrgicas, jalecos descartáveis, protetores faciais, entre outros Equipamentos de Proteção Individual (EPIs). Pelo resultado do chamamento público, a empresa conveniada deverá aplicar o desconto sobre o valor normal de todos os produtos de EPIs oferecidos". </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header" id="headingFour">
+            <h2 class="mb-0">
+              <span>Como acessar?</span>
+              <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour"><i class="fa fa-plus-circle"></i></button>
+            </h2>
+          </div>
+          <div id="collapseFour" class="collapse" aria-labelledby="headingFour" data-parent="#accordionExample">
+            <div class="card-body">Basta o inscrito no Sistema Conselhos de Odontologia preencher os dados solicitados – estado, categoria, número de inscrição, CPF e/ou CNPJ – clicar em acessar agora e selecionar os itens desejados. Pronto, depois disso o desconto será aplicado automaticamente na finalização da compra.</div>
+          </div>
         </div>
 
-      <!--  <div class="card">
+        <!--  <div class="card">
 					<div class="card-header" id="headingSeven">
 						<h2 class="mb-0">
 							<span>Como usar o cupom de desconto?</span>
@@ -364,30 +413,30 @@ header("Access-Control-Allow-Headers: Content-Type, *");
         </div>
 -->
         <div class="card">
-					<div class="card-header" id="headingFive">
-						<h2 class="mb-0">
-							<span>A aquisição incide taxa de entrega?</span>
-							<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive"><i class="fa fa-plus-circle"></i></button>
-						</h2>
-					</div>
-					<div id="collapseFive" class="collapse" aria-labelledby="headingFive" data-parent="#accordionExample">
-						<div class="card-body">As condições especiais da Campanha também abrangem a taxa de entrega. A depender do volume da compra de EPIs, na opção de frete convencional, essa taxa é zerada. Para os demais fretes, Sedex e Sedex 10, a taxa será cobrada normalmente.</div>
-					</div>
+          <div class="card-header" id="headingFive">
+            <h2 class="mb-0">
+              <span>A aquisição incide taxa de entrega?</span>
+              <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive"><i class="fa fa-plus-circle"></i></button>
+            </h2>
+          </div>
+          <div id="collapseFive" class="collapse" aria-labelledby="headingFive" data-parent="#accordionExample">
+            <div class="card-body">As condições especiais da Campanha também abrangem a taxa de entrega. A depender do volume da compra de EPIs, na opção de frete convencional, essa taxa é zerada. Para os demais fretes, Sedex e Sedex 10, a taxa será cobrada normalmente.</div>
+          </div>
         </div>
         <div class="card">
-					<div class="card-header" id="headingSix">
-						<h2 class="mb-0">
-							<span>A Campanha EPIs gerou algum custo ao CFO?</span>
-							<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix"><i class="fa fa-plus-circle"></i></button>
-						</h2>
-					</div>
-					<div id="collapseSix" class="collapse" aria-labelledby="headingSix" data-parent="#accordionExample">
-						<div class="card-body">Não. Convênios ocorrem sem qualquer ônus financeiro ao Conselho Federal de Odontologia ou repasse de valores entre as partes envolvidas, e obedecem ao firmado no chamamento público</div>
-					</div>
+          <div class="card-header" id="headingSix">
+            <h2 class="mb-0">
+              <span>A Campanha EPIs gerou algum custo ao CFO?</span>
+              <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix"><i class="fa fa-plus-circle"></i></button>
+            </h2>
+          </div>
+          <div id="collapseSix" class="collapse" aria-labelledby="headingSix" data-parent="#accordionExample">
+            <div class="card-body">Não. Convênios ocorrem sem qualquer ônus financeiro ao Conselho Federal de Odontologia ou repasse de valores entre as partes envolvidas, e obedecem ao firmado no chamamento público</div>
+          </div>
         </div>
-			</div>
-</div>
-</div>
+      </div>
+    </div>
+  </div>
 
   <!--Contact Start -->
   <div class="templatemo_lightgrey" id="Contato">
@@ -405,26 +454,23 @@ header("Access-Control-Allow-Headers: Content-Type, *");
               <div class="col-md-3">
                 <form role="form" action=./sendEmail.php method="POST" id="usrform">
                   <div class="form-group">
-                    <input name="nome" type="text" class="form-control" id="nome" placeholder="Nome Completo"
-                      maxlength="30">
+                    <input name="nome" type="text" class="form-control" id="nome" placeholder="Nome Completo" maxlength="30">
                   </div>
                   <div class="form-group">
                     <input name="email" type="text" class="form-control" id="email" placeholder="E-mail" maxlength="30">
                   </div>
                   <div class="form-group">
-                    <input name="assunto" type="text" class="form-control" id="assunto" placeholder="Assunto"
-                      maxlength="40">
+                    <input name="assunto" type="text" class="form-control" id="assunto" placeholder="Assunto" maxlength="40">
                   </div>
                   <div><button type="submit" class="btn btn-primary-1" name="BTEnvia">ENVIAR</button></div>
                 </form>
               </div>
               <div class="col-md-9">
-              <div class="form-group">
-                <div class="txtarea">
-                  <textarea form="usrform" name="mensagem" rows="10" class="form-control" id="mensagem"
-                    style="font-weight: 300;"></textarea>
+                <div class="form-group">
+                  <div class="txtarea">
+                    <textarea form="usrform" name="mensagem" rows="10" class="form-control" id="mensagem" style="font-weight: 300;"></textarea>
+                  </div>
                 </div>
-              </div>
               </div>
             </div>
           </div>
@@ -467,68 +513,91 @@ header("Access-Control-Allow-Headers: Content-Type, *");
   <script src="js/jquery.cycle2.min.js"></script>
   <script src="js/jquery.cycle2.carousel.min.js"></script>
   <script src="js/jquery.nivo.slider.pack.js"></script>
-  <script $.fn.cycle.defaults.autoSelector = '.slideshow';></script>
+  <script $.fn.cycle.defaults.autoSelector='.slideshow' ;></script>
   <script type="text/javascript">
-    $(function () {
+    $(function() {
       var default_view = 'grid';
       if ($.cookie('view') !== 'undefined') {
-        $.cookie('view', default_view, { expires: 7, path: '/' });
+        $.cookie('view', default_view, {
+          expires: 7,
+          path: '/'
+        });
       }
+
       function get_grid() {
         $('.list').removeClass('list-active');
         $('.grid').addClass('grid-active');
-        $('.prod-cnt').animate({ opacity: 0 }, function () {
+        $('.prod-cnt').animate({
+          opacity: 0
+        }, function() {
           $('.prod-cnt').removeClass('dbox-list');
           $('.prod-cnt').addClass('dbox');
-          $('.prod-cnt').stop().animate({ opacity: 1 });
+          $('.prod-cnt').stop().animate({
+            opacity: 1
+          });
         });
       }
+
       function get_list() {
         $('.grid').removeClass('grid-active');
         $('.list').addClass('list-active');
-        $('.prod-cnt').animate({ opacity: 0 }, function () {
+        $('.prod-cnt').animate({
+          opacity: 0
+        }, function() {
           $('.prod-cnt').removeClass('dbox');
           $('.prod-cnt').addClass('dbox-list');
-          $('.prod-cnt').stop().animate({ opacity: 1 });
+          $('.prod-cnt').stop().animate({
+            opacity: 1
+          });
         });
       }
       if ($.cookie('view') == 'list') {
         $('.grid').removeClass('grid-active');
         $('.list').addClass('list-active');
-        $('.prod-cnt').animate({ opacity: 0 });
+        $('.prod-cnt').animate({
+          opacity: 0
+        });
         $('.prod-cnt').removeClass('dbox');
         $('.prod-cnt').addClass('dbox-list');
-        $('.prod-cnt').stop().animate({ opacity: 1 });
+        $('.prod-cnt').stop().animate({
+          opacity: 1
+        });
       }
 
       if ($.cookie('view') == 'grid') {
         $('.list').removeClass('list-active');
         $('.grid').addClass('grid-active');
-        $('.prod-cnt').animate({ opacity: 0 });
+        $('.prod-cnt').animate({
+          opacity: 0
+        });
         $('.prod-cnt').removeClass('dboxlist');
         $('.prod-cnt').addClass('dbox');
-        $('.prod-cnt').stop().animate({ opacity: 1 });
+        $('.prod-cnt').stop().animate({
+          opacity: 1
+        });
       }
 
-      $('#list').click(function () {
+      $('#list').click(function() {
         $.cookie('view', 'list');
         get_list()
       });
 
-      $('#grid').click(function () {
+      $('#grid').click(function() {
         $.cookie('view', 'grid');
         get_grid();
       });
 
       /* filter */
-      $('.menuSwitch ul li').click(function () {
+      $('.menuSwitch ul li').click(function() {
         var CategoryID = $(this).attr('category');
         $('.menuSwitch ul li').removeClass('cat-active');
         $(this).addClass('cat-active');
 
-        $('.prod-cnt').each(function () {
+        $('.prod-cnt').each(function() {
           if (($(this).hasClass(CategoryID)) == false) {
-            $(this).css({ 'display': 'none' });
+            $(this).css({
+              'display': 'none'
+            });
           };
         });
         $('.' + CategoryID).fadeIn();
@@ -539,7 +608,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
   <script src="js/jquery.singlePageNav.js"></script>
 
   <script type="text/javascript">
-    $(window).load(function () {
+    $(window).load(function() {
       $('#slider').nivoSlider({
         prevText: '',
         nextText: '',
@@ -548,14 +617,14 @@ header("Access-Control-Allow-Headers: Content-Type, *");
     });
   </script>
   <script>
-    $(document).ready(function () {
+    $(document).ready(function() {
 
       // hide #back-top first
       $("#back-top").hide();
 
       // fade in #back-top
-      $(function () {
-        $(window).scroll(function () {
+      $(function() {
+        $(window).scroll(function() {
           if ($(this).scrollTop() > 100) {
             $('#back-top').fadeIn();
           } else {
@@ -564,7 +633,7 @@ header("Access-Control-Allow-Headers: Content-Type, *");
         });
 
         // scroll body to 0px on click
-        $('#back-top a').click(function () {
+        $('#back-top a').click(function() {
           $('body,html').animate({
             scrollTop: 0
           }, 800);
@@ -575,24 +644,22 @@ header("Access-Control-Allow-Headers: Content-Type, *");
     });
   </script>
   <script type="text/javascript">
-
     function toggle_visibility(id) {
       var e = document.getElementById(id);
       if (e.style.display == 'block') {
         e.style.display = 'none';
         $('#togg').text('show footer');
-      }
-      else {
+      } else {
         e.style.display = 'block';
         $('#togg').text('hide footer');
       }
     }
-      //-->
+    //-->
   </script>
 
   <script type="text/javascript">
-    $(function () {
-      $('a[href*=#]:not([href=#])').click(function () {
+    $(function() {
+      $('a[href*=#]:not([href=#])').click(function() {
         if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
           var target = $(this.hash);
           target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
@@ -609,38 +676,38 @@ header("Access-Control-Allow-Headers: Content-Type, *");
   <script type="text/javascript" src="./js/stickUp.min.js"></script>
   <script type="text/javascript">
     //initiating jQuery
-    jQuery(function ($) {
-      $(document).ready(function () {
+    jQuery(function($) {
+      $(document).ready(function() {
         //enabling stickUp on the '.navbar-wrapper' class
         $('.mWrapper').stickUp();
       });
     });
   </script>
   <script>
-    $('a.menu').click(function () {
+    $('a.menu').click(function() {
       $('a.menu').removeClass("active");
       $(this).addClass("active");
     });
   </script>
   <!--scroll to specific id when click on menu-->
 
-  <!-- Começa script do acordeon --> 
+  <!-- Começa script do acordeon -->
 
   <script>
-    $(document).ready(function(){
+    $(document).ready(function() {
       // Add minus icon for collapse element which is open by default
-      $(".collapse.show").each(function(){
+      $(".collapse.show").each(function() {
         $(this).siblings(".card-header").find(".btn i").addClass("fa-minus-circle").removeClass("fa-plus-circle");
       });
-      
+
       // Toggle plus minus icon on show hide of collapse element
-      $(".collapse").on('show.bs.collapse', function(){
+      $(".collapse").on('show.bs.collapse', function() {
         $(this).parent().find(".card-header .btn i").removeClass("fa-plus-circle").addClass("fa-minus-circle");
-      }).on('hide.bs.collapse', function(){
+      }).on('hide.bs.collapse', function() {
         $(this).parent().find(".card-header .btn i").removeClass("fa-minus-circle").addClass("fa-plus-circle");
       });
     });
-    </script>
+  </script>
 
   <script>
     // Cache selectors
@@ -650,14 +717,16 @@ header("Access-Control-Allow-Headers: Content-Type, *");
       // All list items
       menuItems = topMenu.find("a"),
       // Anchors corresponding to menu items
-      scrollItems = menuItems.map(function () {
+      scrollItems = menuItems.map(function() {
         var item = $($(this).attr("href"));
-        if (item.length) { return item; }
+        if (item.length) {
+          return item;
+        }
       });
 
     // Bind click handler to menu items
     // so we can get a fancy scroll animation
-    menuItems.click(function (e) {
+    menuItems.click(function(e) {
       var href = $(this).attr("href"),
         offsetTop = href === "#" ? 0 : $(href).offset().top - topMenuHeight + 1;
       $('html, body').stop().animate({
@@ -667,19 +736,21 @@ header("Access-Control-Allow-Headers: Content-Type, *");
     });
 
     // Bind to scroll
-    $(window).scroll(function () {
+    $(window).scroll(function() {
       // Get container scroll position
       var fromTop = $(this).scrollTop() + topMenuHeight;
 
       // Get id of current scroll item
-      var cur = scrollItems.map(function () {
+      var cur = scrollItems.map(function() {
         if ($(this).offset().top < fromTop) return this;
       }); // Get the id of the current element cur=cur[cur.length-1]; var
-      id = cur && cur.length ? cur[0].id : ""; if (lastId !== id) {
+      id = cur && cur.length ? cur[0].id : "";
+      if (lastId !== id) {
         lastId = id; // Set/remove active class menuItems
         parent().removeClass("active").end().filter("[href=#" + id + "]").parent().addClass("active");
       }
-    }); </script>
+    });
+  </script>
 </body>
 
 </html>
