@@ -57,7 +57,7 @@ $insc = $_POST['insc'];
 $QueryPessoa = "SELECT `id_situacao` FROM `tb_pessoa` WHERE `cpf_cnpj` LIKE '$cpf_cnpj' and `scro` LIKE '$scro' and `id_categoria` LIKE '$id_categoria' and `insc` LIKE '$insc' and `insc` != 0";
 $QuerySiscafi = "SELECT `id_situacao` FROM `tb_siscafi` WHERE `cpf_cnpj` LIKE '$cpf_cnpj' and `scro` LIKE '$scro' and `id_categoria` LIKE '$id_categoria' and `insc` LIKE '$insc' and `insc` != 0";
 // $QueryCupom = "SELECT `cupom` FROM `tb_cupom` WHERE `situacao` LIKE 'Disponivel'";
-$QueryDB =  "INSERT INTO `tb_cupom`(`cupom`, `scro`, `id_categoria`, `insc`) VALUES ('IA2FXAJ51PVR','$scro','$id_categoria','$insc')";
+$QueryDB =  "INSERT INTO `tb_cupom` (`cupom`, `scro`, `id_categoria`, `insc`, `id_origem`, `data_validacao`) VALUES ('IA2FXAJ51PVR', '$scro', '$id_categoria', '$insc', '1', current_timestamp(2));";
 
 //echo $QueryDB;
 
