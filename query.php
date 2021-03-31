@@ -71,7 +71,7 @@ if ($contagem > 0 && $contagem != null) {
     $stmtDB = $con->prepare($QueryDB);
     $stmtDB->execute();
     // header('Location: https://www.octamed.com.br/?cupom=IA2FXAJ51PVR');
-    header('Location: https://www.epi.cfo.org.br/waiting/index.html');
+    header('Location: ./main.html');
 } else {
     $stmt = $con->prepare($QuerySiscafi);
     $stmt->execute();
@@ -82,7 +82,7 @@ if ($contagem > 0 && $contagem != null) {
         $stmtDB = $con->prepare($QueryDB);
         $stmtDB->execute();
         // header('Location: https://www.octamed.com.br/?cupom=IA2FXAJ51PVR');
-        header('Location: https://www.epi.cfo.org.br/waiting/index.html');
+        header('Location: ./main.html');
     } else {
         echo "<script language='javascript' type='text/javascript'>alert('Os dados inseridos estão incorretos, por favor verifique e valide novamente.');window.location.href='https://epi.cfo.org.br/';</script>";
         exit();
