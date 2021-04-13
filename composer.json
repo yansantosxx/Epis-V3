@@ -2,6 +2,6 @@
     "require": {
         "catfan/medoo": "^1.7",
         "dompdf/dompdf": "^0.8.4",
-        "phpmailer/phpmailer": "^6.1"
+        "phpmailer/phpmailer": "^6.4"
     }
 }

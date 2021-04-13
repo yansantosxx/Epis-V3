@@ -470,7 +470,7 @@
                     <input name="assunto" type="text" class="form-control" id="assunto" placeholder="Assunto" maxlength="40">
                   </div>
                   <div><button type="submit" class="btn btn-primary-1" name="BTEnvia">ENVIAR</button></div>
-                </form>
+                  </form>
               </div>
               <div class="col-md-9">
                 <div class="form-group">
@@ -479,6 +479,7 @@
                   </div>
                 </div>
               </div>
+              
             </div>
           </div>
         </div>
