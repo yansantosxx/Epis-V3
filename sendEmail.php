@@ -1,5 +1,5 @@
 <?php
-  echo ( extension_loaded ( 'openssl' )? 'SSL carregado' : 'SSL não carregado' ). "\ n" ; 
+
 //Import PHPMailer classes into the global namespace
 //These must be at the top of your script, not inside a function
 use PHPMailer\PHPMailer\PHPMailer;
