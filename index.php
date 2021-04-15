@@ -503,27 +503,39 @@
         <div class="clear"></div>
         <div class="container">
             <div class="row">
-              <div class="col-md-3">
-                <form role="form" action=./sendEmail.php method="POST" id="usrform">
-                  <div class="form-group">
-                    <input name="nome" type="text" class="form-control" id="nome" placeholder="Nome Completo" maxlength="30">
-                  </div>
-                  <div class="form-group">
-                    <input name="email" type="text" class="form-control" id="email" placeholder="E-mail" maxlength="30">
-                  </div>
-                  <div class="form-group">
-                    <input name="assunto" type="text" class="form-control" id="assunto" placeholder="Assunto" maxlength="40">
-                  </div>
-                  <div><button type="submit" class="btn btn-primary-1" name="BTEnvia">ENVIAR</button></div>
-                  </form>
-              </div>
-              <div class="col-md-9">
-                <div class="form-group">
-                  <div class="txtarea">
-                    <textarea form="usrform" name="mensagem" rows="10" class="form-control" id="mensagem" style="font-weight: 300;"></textarea>
-                  </div>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <form role="form" action=./sendEmail.php method="POST" id="usrform">
+                                <div class="form-group">
+                                    <input name="nome" type="text" class="form-control" id="nome"
+                                           placeholder="Nome Completo" maxlength="30">
+                                </div>
+                                <div class="form-group">
+                                    <input name="email" type="text" class="form-control" id="email" placeholder="E-mail"
+                                           maxlength="30">
+                                </div>
+                                <div class="form-group">
+                                    <input name="assunto" type="text" class="form-control" id="assunto"
+                                           placeholder="Assunto" maxlength="40">
+                                </div>
+                                <div>
+                                    <button type="submit" class="btn btn-primary-1" name="BTEnvia">ENVIAR</button>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="col-md-9">
+                            <div class="form-group">
+                                <div class="txtarea">
+                                    <textarea form="usrform" name="mensagem" rows="10" class="form-control"
+                                              id="mensagem" style="font-weight: 300;"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-              </div>
+
+            </div>
         </div>
     </div>
 </div>
@@ -616,6 +628,7 @@
             });
         }
 
+
         if ($.cookie('view') == 'grid') {
             $('.list').removeClass('list-active');
             $('.grid').addClass('grid-active');
@@ -628,6 +641,7 @@
                 opacity: 1
             });
         }
+
 
         $('#list').click(function () {
             $.cookie('view', 'list');
