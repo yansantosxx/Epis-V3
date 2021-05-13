@@ -509,14 +509,14 @@
                             <form role="form" action=./sendEmail.php method="POST" id="usrform">
                                 <div class="form-group">
                                     <input name="nome" type="text" class="form-control" id="nome"
-                                           placeholder="Nome Completo" maxlength="30">
+                                        required placeholder="Nome Completo" maxlength="30">
                                 </div>
                                 <div class="form-group">
                                     <input name="email" type="text" class="form-control" id="email" placeholder="E-mail"
-                                           maxlength="30">
+                                         required maxlength="30">
                                 </div>
                                 <div class="form-group">
-                                    <input name="assunto" type="text" class="form-control" id="assunto"
+                                    <input name="assunto" type="text" class="form-control" id="assunto" required
                                            placeholder="Assunto" maxlength="40">
                                 </div>
                                 <div>
@@ -528,7 +528,7 @@
                             <div class="form-group">
                                 <div class="txtarea">
                                     <textarea form="usrform" name="mensagem" rows="10" class="form-control"
-                                              id="mensagem" style="font-weight: 300;"></textarea>
+                                              id="mensagem" required style="font-weight: 300;"></textarea>
                                 </div>
                             </div>
                         </div>
