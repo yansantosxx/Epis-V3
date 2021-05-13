@@ -534,7 +534,6 @@
                         </div>
                     </div>
                 </div>
-
             </div>
         </div>
     </div>
@@ -628,7 +627,6 @@
             });
         }
 
-
         if ($.cookie('view') == 'grid') {
             $('.list').removeClass('list-active');
             $('.grid').addClass('grid-active');
@@ -641,8 +639,6 @@
                 opacity: 1
             });
         }
-
-
         $('#list').click(function () {
             $.cookie('view', 'list');
             get_list()
