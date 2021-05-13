@@ -20,8 +20,9 @@ $mail = new PHPMailer(true);
         ]
     ];
     //Server settings
-    $mail->SMTPDebug = 3;                      //Enable verbose debug output
+    //$mail->SMTPDebug = 3;                      //Enable verbose debug output
     $mail->isSMTP();                                            //Send using SMTP
+    $mail->Mailer = smtp;
     $mail->Host       = 'email-ssl.com.br';                     //Set the SMTP server to send through
     $mail->SMTPAuth   = true;                                   //Enable SMTP authentication
     $mail->Username   = 'campanhaepis@cfo.org.br';        //SMTP username
