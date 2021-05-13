@@ -639,7 +639,6 @@
                 opacity: 1
             });
         }
-
         $('#list').click(function () {
             $.cookie('view', 'list');
             get_list()
