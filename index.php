@@ -528,7 +528,7 @@
                             <div class="form-group">
                                 <div class="txtarea">
                                     <textarea form="usrform" name="mensagem" rows="10" class="form-control"
-                                              id="mensagem" required style="font-weight: 300;"></textarea>
+                                              id="mensagem" required style="font-weight: 500;"></textarea>
                                 </div>
                             </div>
                         </div>
